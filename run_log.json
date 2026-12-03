@@ -2935,8 +2935,8 @@
   {
     "id": 420,
     "start_time": "2026-12-03T18:35:45.039149+00:00",
-    "stop_time": null,
-    "duration_minutes": null,
-    "status": "running"
+    "stop_time": "2026-12-03T20:04:06.488558+00:00",
+    "duration_minutes": 88,
+    "status": "completed"
   }
 ]

@@ -2949,15 +2949,15 @@
   {
     "id": 422,
     "start_time": "2026-12-04T11:24:28.796884+00:00",
-    "stop_time": null,
-    "duration_minutes": null,
-    "status": "running"
+    "stop_time": "2026-12-04T13:24:28.796884+00:00",
+    "duration_minutes": 120,
+    "status": "completed"
   },
   {
     "id": 423,
     "start_time": "2026-12-04T15:38:14.020615+00:00",
-    "stop_time": null,
-    "duration_minutes": null,
-    "status": "running"
+    "stop_time": "2026-12-04T17:50:13.251733+00:00",
+    "duration_minutes": 132,
+    "status": "completed"
   }
 ]

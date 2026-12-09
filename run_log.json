@@ -3033,8 +3033,8 @@
   {
     "id": 434,
     "start_time": "2026-12-09T02:16:11.380157+00:00",
-    "stop_time": null,
-    "duration_minutes": null,
-    "status": "running"
+    "stop_time": "2026-12-09T03:59:49.981332+00:00",
+    "duration_minutes": 104,
+    "status": "completed"
   }
 ]

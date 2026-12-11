@@ -3064,5 +3064,12 @@
     "stop_time": "2026-12-11T09:33:53.844543+00:00",
     "duration_minutes": 75,
     "status": "completed"
+  },
+  {
+    "id": 439,
+    "start_time": "2026-12-11T11:53:51.890154+00:00",
+    "stop_time": null,
+    "duration_minutes": null,
+    "status": "running"
   }
 ]

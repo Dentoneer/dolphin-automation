@@ -3173,8 +3173,8 @@
   {
     "id": 454,
     "start_time": "2026-12-16T10:03:10.879895+00:00",
-    "stop_time": null,
-    "duration_minutes": null,
-    "status": "running"
+    "stop_time": "2026-12-16T12:01:42.836414+00:00",
+    "duration_minutes": 119,
+    "status": "completed"
   }
 ]

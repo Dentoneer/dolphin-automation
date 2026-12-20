@@ -3257,8 +3257,8 @@
   {
     "id": 466,
     "start_time": "2026-12-20T20:25:58.214894+00:00",
-    "stop_time": null,
-    "duration_minutes": null,
-    "status": "running"
+    "stop_time": "2026-12-20T22:07:19.707063+00:00",
+    "duration_minutes": 101,
+    "status": "completed"
   }
 ]

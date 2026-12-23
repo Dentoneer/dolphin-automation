@@ -3313,8 +3313,8 @@
   {
     "id": 474,
     "start_time": "2026-12-23T21:47:53.983723+00:00",
-    "stop_time": null,
-    "duration_minutes": null,
-    "status": "running"
+    "stop_time": "2026-12-23T23:38:33.054682+00:00",
+    "duration_minutes": 111,
+    "status": "completed"
   }
 ]

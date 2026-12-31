@@ -4100,5 +4100,12 @@
     "stop_time": "2026-12-31T15:04:56+00:00",
     "duration_minutes": 3,
     "status": "stopped_early"
+  },
+  {
+    "id": 587,
+    "start_time": "2026-12-31T22:27:30.658811+00:00",
+    "stop_time": null,
+    "duration_minutes": null,
+    "status": "running"
   }
 ]

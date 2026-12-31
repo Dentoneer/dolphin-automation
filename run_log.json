@@ -4041,50 +4041,50 @@
   {
     "id": 578,
     "start_time": "2026-12-30T17:40:41.870972+00:00",
-    "stop_time": null,
-    "duration_minutes": null,
-    "status": "running"
+    "stop_time": "2026-12-30T19:40:41.870972+00:00",
+    "duration_minutes": 120,
+    "status": "completed"
   },
   {
     "id": 579,
     "start_time": "2026-12-30T17:44:47.397416+00:00",
-    "stop_time": null,
-    "duration_minutes": null,
-    "status": "running"
+    "stop_time": "2026-12-30T19:44:47.397416+00:00",
+    "duration_minutes": 120,
+    "status": "completed"
   },
   {
     "id": 580,
     "start_time": "2026-12-30T17:48:47.241246+00:00",
-    "stop_time": null,
-    "duration_minutes": null,
-    "status": "running"
+    "stop_time": "2026-12-30T19:48:47.241246+00:00",
+    "duration_minutes": 120,
+    "status": "completed"
   },
   {
     "id": 581,
     "start_time": "2026-12-30T17:52:45.173039+00:00",
-    "stop_time": null,
-    "duration_minutes": null,
-    "status": "running"
+    "stop_time": "2026-12-30T19:52:45.173039+00:00",
+    "duration_minutes": 120,
+    "status": "completed"
   },
   {
     "id": 582,
     "start_time": "2026-12-30T17:56:43.832992+00:00",
-    "stop_time": null,
-    "duration_minutes": null,
-    "status": "running"
+    "stop_time": "2026-12-30T19:56:43.832992+00:00",
+    "duration_minutes": 120,
+    "status": "completed"
   },
   {
     "id": 583,
     "start_time": "2026-12-30T18:00:45.972196+00:00",
-    "stop_time": null,
-    "duration_minutes": null,
-    "status": "running"
+    "stop_time": "2026-12-30T20:00:45.972196+00:00",
+    "duration_minutes": 120,
+    "status": "completed"
   },
   {
     "id": 584,
     "start_time": "2026-12-30T22:39:32.970387+00:00",
-    "stop_time": null,
-    "duration_minutes": null,
-    "status": "running"
+    "stop_time": "2026-12-30T22:53:08+00:00",
+    "duration_minutes": 14,
+    "status": "stopped_early"
   }
 ]

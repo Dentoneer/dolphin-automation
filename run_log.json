@@ -4125,8 +4125,8 @@
   {
     "id": 590,
     "start_time": "2027-01-01T22:31:09.230648+00:00",
-    "stop_time": null,
-    "duration_minutes": null,
-    "status": "running"
+    "stop_time": "2027-01-01T23:34:18+00:00",
+    "duration_minutes": 63,
+    "status": "completed"
   }
 ]
